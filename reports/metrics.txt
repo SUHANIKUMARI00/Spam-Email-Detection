@@ -1,0 +1,6 @@
+===== MODEL METRICS =====
+
+Accuracy : 0.9787
+Precision: 0.9739
+Recall   : 0.8550
+F1 Score : 0.9106

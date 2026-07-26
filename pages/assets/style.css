@@ -1,0 +1,356 @@
+/* ==========================================================
+   AI Spam Detection Dashboard
+   Premium Glassmorphism Theme
+========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+html,
+body,
+[data-testid="stAppViewContainer"] {
+
+    background: #07111f;
+
+    background-image:
+        radial-gradient(circle at top left, #1d4ed822, transparent 35%),
+        radial-gradient(circle at bottom right, #0ea5e922, transparent 35%);
+
+    color: white;
+
+}
+
+/* Hide Streamlit Elements */
+
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+header {
+    visibility: hidden;
+}
+
+/* Main Container */
+
+.main .block-container {
+
+    padding-top: 2rem;
+
+    padding-bottom: 2rem;
+
+    max-width: 1300px;
+
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+
+    width: 10px;
+
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: #2563eb;
+
+    border-radius: 20px;
+
+}
+
+/* Glass Card */
+
+.glass {
+
+    background: rgba(255, 255, 255, .05);
+
+    backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255, 255, 255, .1);
+
+    border-radius: 24px;
+
+    padding: 28px;
+
+    box-shadow:
+
+        0 10px 35px rgba(0, 0, 0, .45);
+
+    margin-bottom: 25px;
+
+    transition: .35s;
+
+}
+
+.glass:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+
+        0 18px 45px rgba(37, 99, 235, .25);
+
+}
+
+/* Hero Title */
+
+.hero-title {
+
+    font-size: 58px;
+
+    font-weight: 800;
+
+    color: white;
+
+    line-height: 1.2;
+
+}
+
+.hero-sub {
+
+    font-size: 20px;
+
+    color: #94a3b8;
+
+    margin-top: 15px;
+
+}
+
+/* Gradient */
+
+.gradient {
+
+    background: linear-gradient(90deg,
+
+            #38bdf8,
+
+            #2563eb,
+
+            #7c3aed);
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+
+}
+
+/* KPI Cards */
+
+.metric {
+
+    background: linear-gradient(145deg,
+
+            rgba(255, 255, 255, .06),
+
+            rgba(255, 255, 255, .02));
+
+    padding: 25px;
+
+    border-radius: 22px;
+
+    text-align: center;
+
+    transition: .3s;
+
+    border: 1px solid rgba(255, 255, 255, .08);
+
+}
+
+.metric:hover {
+
+    transform: scale(1.03);
+
+}
+
+.metric h1 {
+
+    font-size: 42px;
+
+    margin: 0;
+
+    color: #38bdf8;
+
+}
+
+.metric p {
+
+    margin-top: 8px;
+
+    color: #cbd5e1;
+
+}
+
+/* Buttons */
+
+.stButton>button {
+
+    width: 100%;
+
+    background: linear-gradient(90deg,
+
+            #2563eb,
+
+            #7c3aed);
+
+    color: white;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    padding: 15px;
+
+    border-radius: 16px;
+
+    border: none;
+
+    transition: .35s;
+
+}
+
+.stButton>button:hover {
+
+    transform: scale(1.02);
+
+    box-shadow:
+
+        0 12px 30px rgba(37, 99, 235, .45);
+
+}
+
+/* Text Area */
+
+textarea {
+
+    background: #0f172a !important;
+
+    color: white !important;
+
+    border-radius: 18px !important;
+
+    border: 1px solid #334155 !important;
+
+    font-size: 17px !important;
+
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+
+    background: #081423;
+
+    border-right: 1px solid rgba(255, 255, 255, .08);
+
+}
+
+[data-testid="stSidebar"] h1 {
+
+    color: white;
+
+}
+
+[data-testid="stSidebar"] p {
+
+    color: #cbd5e1;
+
+}
+
+/* Success Card */
+
+.success {
+
+    background:
+
+        linear-gradient(90deg,
+
+            #10b981,
+
+            #22c55e);
+
+    padding: 22px;
+
+    border-radius: 18px;
+
+    color: white;
+
+    font-size: 25px;
+
+    font-weight: 700;
+
+    text-align: center;
+
+}
+
+/* Error Card */
+
+.danger {
+
+    background:
+
+        linear-gradient(90deg,
+
+            #dc2626,
+
+            #ef4444);
+
+    padding: 22px;
+
+    border-radius: 18px;
+
+    color: white;
+
+    font-size: 25px;
+
+    font-weight: 700;
+
+    text-align: center;
+
+}
+
+/* Footer */
+
+.footer {
+
+    text-align: center;
+
+    padding: 40px;
+
+    font-size: 15px;
+
+    color: #94a3b8;
+
+}
+
+/* Card Title */
+
+.card-title {
+
+    font-size: 30px;
+
+    font-weight: 700;
+
+    margin-bottom: 18px;
+
+}
+
+/* Divider */
+
+hr {
+
+    border: none;
+
+    height: 1px;
+
+    background: #334155;
+
+    margin: 35px 0;
+
+}
